@@ -1,0 +1,8 @@
+scikit-learn>=1.0
+numpy>=1.21
+
+# Optional, hanya jika ingin menjalankan versi PyTorch:
+# torch
+
+#Kalau cuma mau versi sklearn, cukup:
+pip install -r requirements.txt
